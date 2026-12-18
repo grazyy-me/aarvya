@@ -1,5 +1,6 @@
 # local tooling / session state
 .claude/
+.andromity/
 
 # OS junk
 .DS_Store
